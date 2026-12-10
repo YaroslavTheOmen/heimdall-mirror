@@ -1,0 +1,114 @@
+.network-contacts-section,
+.network-discovered-section,
+.network-relays-section {
+    margin: 20px 0 0 10px;
+    padding: 0;
+}
+
+.network-section-name {
+    margin-bottom: 5px;
+}
+
+.network-section-desc {
+    color: var(--color-text-muted);
+}
+
+.network-section-list {
+    margin-top: 10px;
+    padding: 0;
+
+    list-style: none;
+}
+
+.network-user-entry {
+    min-width: 0;
+    padding: 7.5px 20px;
+
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.network-user-avatar {
+    flex-shrink: 0;
+}
+
+.network-name-button {
+    width: fit-content;
+    max-width: 100%;
+
+    padding: 0;
+    border: 0;
+
+    overflow: hidden;
+
+    color: var(--color-text);
+    font: inherit;
+    text-align: left;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+
+    background: none;
+    cursor: pointer;
+
+    transition: color var(--transition-fast);
+}
+
+.network-user-entry:hover .network-name-button {
+    color: var(--color-accent);
+}
+
+.network-relay-entry {
+    min-width: 0;
+    padding: 10px 20px;
+
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.network-relay-info {
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.network-relay-name-button {
+    width: fit-content;
+    max-width: 100%;
+
+    padding: 0;
+    border: 0;
+
+    overflow: hidden;
+
+    color: var(--color-text);
+    font: inherit;
+    font-size: 1.05rem;
+    text-align: left;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+
+    background: none;
+    cursor: pointer;
+
+    transition: color var(--transition-fast);
+}
+
+.network-relay-entry:hover .network-relay-name-button {
+    color: var(--color-accent);
+}
+
+.network-relay-id {
+    max-width: 100%;
+
+    overflow: hidden;
+
+    color: var(--color-text-muted);
+    font-size: 0.85rem;
+
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
